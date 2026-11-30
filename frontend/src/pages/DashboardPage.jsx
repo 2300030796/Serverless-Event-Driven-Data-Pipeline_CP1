@@ -33,7 +33,7 @@ export default function DashboardPage() {
         <div className="p-4 bg-indigo-500/10 rounded-2xl border border-indigo-500/20 text-indigo-400">
           <RefreshCw className="w-8 h-8 animate-spin" />
         </div>
-        <p className="text-slate-400 font-semibold text-sm">Connecting to MySQL backend analytics engine...</p>
+        <p className="text-slate-400 font-semibold text-sm">Connecting to MySQL backend analytics engine....</p>
       </div>
     );
   }

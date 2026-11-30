@@ -8,7 +8,7 @@
 
 ## Executive Summary & Final System Architecture
 
-The **CLOUD-09 Serverless Event-Driven Data Pipeline** is an enterprise-grade engineering system designed to ingest, queue, transform, store, and analyze streaming event data. The system establishes a direct side-by-side comparison between an **Always-On Baseline Ingestion Pipeline (O2 Reference)** and a **Serverless Event-Driven Data Pipeline (O3 Technical Contribution)**, integrated with real-time **Analytics & Dashboard (O4 System Integration)**, and validated under **Fault-Injection & Negative-Test Campaigns (O5 System Assurance)**.
+The **CLOUD-09 Serverless Event-Driven Data Pipeline** is an enterprise-level engineering solution developed to ingest, queue, process, store, and analyze streaming event data. The system provides a direct comparison between an **Always-On Baseline Ingestion Pipeline (O2 Reference)** and a **Serverless Event-Driven Data Pipeline (O3 Technical Contribution)**, supported by real-time **Analytics & Dashboard (O4 System Integration)** and evaluated through **Fault-Injection & Negative-Testing Campaigns (O5 System Assurance)**.
 
 ```
                                       +---------------------------------------------+
